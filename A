@@ -1,0 +1,5 @@
+Die Benutzeroberfläche hat zwei Eingabefelder für p und q, einen Button „Berechnen“ und Ausgabefelder für die Diskriminante und die Lösungen.
+Der Benutzer gibt p und q ein und klickt auf „Berechnen“. Danach wird die Diskriminante berechnet und angezeigt. Je nach Wert der Diskriminante gibt das Programm keine Lösung, eine Lösung oder zwei Lösungen aus.
+
+
+Wenn beide Lösungen denselben Wert haben (x₁ = x₂), soll das Programm nur eine Lösung anzeigen. Zum Beispiel: „eine Lösung: x = -9“.
